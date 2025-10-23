@@ -1,0 +1,5 @@
+{
+  "name": "Emergency QRy",
+  "description": "An application for runners and cyclists to store their emergency contact and medical information. This information is designed to be accessed via a QR code in case of an emergency.",
+  "requestFramePermissions": []
+}
